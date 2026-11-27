@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+dist/
+target/
+.env
+*.log
+.DS_Store
+
+# Android build artifacts
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/app/.cxx/
+frontend/android/local.properties
